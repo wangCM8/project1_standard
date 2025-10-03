@@ -1,0 +1,35 @@
+2025-06-04 13:03:49.562
+[test message1] System.Net.Mail.SmtpException: SMTP 伺服器需要安全連接，或用戶端未經驗證。 伺服器回應為: 5.7.0 Authentication Required. For more information, go to
+   於 System.Net.Mail.SendMailAsyncResult.End(IAsyncResult result)
+   於 System.Net.Mail.SmtpClient.SendMailCallback(IAsyncResult result)
+------------------------------------------------------------------
+2025-06-04 13:03:59.543
+[test message1] System.Net.Mail.SmtpException: SMTP 伺服器需要安全連接，或用戶端未經驗證。 伺服器回應為: 5.7.0 Authentication Required. For more information, go to
+   於 System.Net.Mail.SendMailAsyncResult.End(IAsyncResult result)
+   於 System.Net.Mail.SmtpClient.SendMailCallback(IAsyncResult result)
+------------------------------------------------------------------
+2025-06-04 13:05:05.557
+[test message1] System.Net.Mail.SmtpException: SMTP 伺服器需要安全連接，或用戶端未經驗證。 伺服器回應為: 5.7.0 Authentication Required. For more information, go to
+   於 System.Net.Mail.SendMailAsyncResult.End(IAsyncResult result)
+   於 System.Net.Mail.SmtpClient.SendMailCallback(IAsyncResult result)
+------------------------------------------------------------------
+2025-06-04 13:08:50.348
+[test message1] System.Net.Mail.SmtpException: SMTP 伺服器需要安全連接，或用戶端未經驗證。 伺服器回應為: 5.7.0 Authentication Required. For more information, go to
+   於 System.Net.Mail.SendMailAsyncResult.End(IAsyncResult result)
+   於 System.Net.Mail.SmtpClient.SendMailCallback(IAsyncResult result)
+------------------------------------------------------------------
+2025-06-04 13:09:56.081
+[test message1] System.Net.Mail.SmtpException: SMTP 伺服器需要安全連接，或用戶端未經驗證。 伺服器回應為: 5.7.0 Authentication Required. For more information, go to
+   於 System.Net.Mail.SendMailAsyncResult.End(IAsyncResult result)
+   於 System.Net.Mail.SmtpClient.SendMailCallback(IAsyncResult result)
+------------------------------------------------------------------
+2025-06-04 13:28:08.190
+[test message1] System.Net.Mail.SmtpException: SMTP 伺服器需要安全連接，或用戶端未經驗證。 伺服器回應為: 5.7.0 Authentication Required. For more information, go to
+   於 System.Net.Mail.SendMailAsyncResult.End(IAsyncResult result)
+   於 System.Net.Mail.SmtpClient.SendMailCallback(IAsyncResult result)
+------------------------------------------------------------------
+2025-06-04 13:28:13.110
+[test message1] System.Net.Mail.SmtpException: SMTP 伺服器需要安全連接，或用戶端未經驗證。 伺服器回應為: 5.7.0 Authentication Required. For more information, go to
+   於 System.Net.Mail.SendMailAsyncResult.End(IAsyncResult result)
+   於 System.Net.Mail.SmtpClient.SendMailCallback(IAsyncResult result)
+------------------------------------------------------------------

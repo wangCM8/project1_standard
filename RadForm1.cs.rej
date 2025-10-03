@@ -1,0 +1,12 @@
+diff a/TelerikWinFormsApp5/RadForm1.cs b/TelerikWinFormsApp5/RadForm1.cs	(rejected hunks)
+@@ -11896,8 +11896,8 @@
+                     Path += FullPath[i].Trim().ToString() + "/";
+                 }
+ 
+-                CNCLoadFileInDirectory(mycncHandle[0], Path);
+-                //CNCLoadFileInDirectory(cncHandle, Path);
++                //CNCLoadFileInDirectory(mycncHandle[0], Path);
++                CNCLoadFileInDirectory(cncHandle, Path);
+             }
+ 
+ 

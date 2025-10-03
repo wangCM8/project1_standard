@@ -1,0 +1,30 @@
+2025-06-05 08:55:06.085
+M.1 ret2:EW_SOCKET
+
+------------------------------------------------------------------
+2025-06-05 08:58:23.616
+M.2 ret3:EW_SOCKET
+
+------------------------------------------------------------------
+2025-06-05 08:58:42.553
+[test message1] System.Net.Mail.SmtpException: 傳送郵件失敗。 ---> System.Net.WebException: 無法連接至遠端伺服器 ---> System.Net.Sockets.SocketException: 連線嘗試失敗，因為連線對象有一段時間並未正確回應，或是連線建立失敗，因為連線的主機無法回應。 10.0.0.1:587
+   於 System.Net.Sockets.Socket.InternalEndConnect(IAsyncResult asyncResult)
+   於 System.Net.Sockets.Socket.EndConnect(IAsyncResult asyncResult)
+   於 System.Net.ServicePoint.ConnectSocketInternal(Boolean connectFailure, Socket s4, Socket s6, Socket& socket, IPAddress& address, ConnectSocketState state, IAsyncResult asyncResult, Exception& exception)
+   --- 內部例外狀況堆疊追蹤的結尾 ---
+   於 System.Net.Mail.SmtpConnection.ConnectAndHandshakeAsyncResult.End(IAsyncResult result)
+   於 System.Net.Mail.SmtpTransport.EndGetConnection(IAsyncResult result)
+   於 System.Net.Mail.SmtpClient.ConnectCallback(IAsyncResult result)
+   --- 內部例外狀況堆疊追蹤的結尾 ---
+------------------------------------------------------------------
+2025-06-05 09:00:16.555
+[test message1] System.Net.Mail.SmtpException: 傳送郵件失敗。 ---> System.Net.WebException: 無法連接至遠端伺服器 ---> System.Net.Sockets.SocketException: 連線嘗試失敗，因為連線對象有一段時間並未正確回應，或是連線建立失敗，因為連線的主機無法回應。 10.0.0.1:587
+   於 System.Net.Sockets.Socket.InternalEndConnect(IAsyncResult asyncResult)
+   於 System.Net.Sockets.Socket.EndConnect(IAsyncResult asyncResult)
+   於 System.Net.ServicePoint.ConnectSocketInternal(Boolean connectFailure, Socket s4, Socket s6, Socket& socket, IPAddress& address, ConnectSocketState state, IAsyncResult asyncResult, Exception& exception)
+   --- 內部例外狀況堆疊追蹤的結尾 ---
+   於 System.Net.Mail.SmtpConnection.ConnectAndHandshakeAsyncResult.End(IAsyncResult result)
+   於 System.Net.Mail.SmtpTransport.EndGetConnection(IAsyncResult result)
+   於 System.Net.Mail.SmtpClient.ConnectCallback(IAsyncResult result)
+   --- 內部例外狀況堆疊追蹤的結尾 ---
+------------------------------------------------------------------

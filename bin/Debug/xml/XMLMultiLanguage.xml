@@ -1,0 +1,2269 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<text>
+  <!-- 軟體名稱 -->
+  <label>
+    <vsname>RadForm1</vsname>
+    <English>Kafo Smart Machine</English>
+    <中文>高鋒 智慧機械</中文>
+    <にほんご>Kafo スマートマシナリー</にほんご>
+  </label>
+  
+  <!-- Page14 control items -->
+  <!--使用者-->
+  <label>
+    <vsname>radPageViewPage14</vsname>
+    <English>User</English>
+    <中文>使用者</中文>
+    <にほんご>ユーザー</にほんご>
+  </label>
+  <label>
+    <vsname>radLabel1</vsname>
+    <English>Account</English>
+    <中文>帳號</中文>
+    <にほんご>口座番号</にほんご>
+  </label>
+  <label>
+    <vsname>radLabel2</vsname>
+    <English>Password</English>
+    <中文>密碼</中文>
+    <にほんご>パスワード</にほんご>
+  </label>
+  <label>
+    <vsname>radButton18</vsname>
+    <English>Login</English>
+    <中文>登入</中文>
+    <にほんご>サインイン</にほんご>
+  </label>
+  <label>
+    <vsname>radButton17</vsname>
+    <English>Cancel</English>
+    <中文>取消</中文>
+    <にほんご>キャンセル</にほんご>
+  </label>
+  <label>
+    <vsname>radButton2</vsname>
+    <English>Logout</English>
+    <中文>登出</中文>
+    <にほんご>サインアウト</にほんご>
+  </label>
+  <label>
+    <vsname>checkBox4</vsname>
+    <English>Hide Password</English>
+    <中文>隱藏字元</中文>
+    <にほんご>J-checkBox4</にほんご>
+  </label>
+
+  <!-- Page7 control items -->
+  <label>
+    <vsname>radPageViewPage7</vsname>
+    <English></English>
+    <中文></中文>
+    <にほんご></にほんご>
+  </label>
+
+  <!-- Page3 control items -->
+  <!--狀態監視-->
+  <label>
+    <vsname>radPageViewPage3</vsname>
+    <English>Machine State</English>
+    <中文>狀況監視</中文>
+    <にほんご>状態監視</にほんご>
+  </label>
+  <label>
+    <vsname>label19</vsname>
+    <English>Running</English>
+    <中文>運轉中</中文>
+    <にほんご>J-radLabel19</にほんご>
+  </label>
+  <label>
+    <vsname>label6</vsname>
+    <English>Preparing</English>
+    <中文>準備中</中文>
+    <にほんご>J-radLabel6</にほんご>
+  </label>
+  <label>
+    <vsname>label7</vsname>
+    <English>Warning</English>
+    <中文>異警</中文>
+    <にほんご>J-radLabel7</にほんご>
+  </label>
+  <label>
+    <vsname>label8</vsname>
+    <English>Offline</English>
+    <中文>離線</中文>
+    <にほんご>J-radLabel8</にほんご>
+  </label>
+  <label>
+    <vsname>label23</vsname>
+    <English>Idle</English>
+    <中文>閒置中</中文>
+    <にほんご>J-radLabel23</にほんご>
+  </label>
+  
+  <!-- Page1 control items -->
+  <!--異警履歷-->
+  <label>
+    <vsname>radPageViewPage1</vsname>
+    <English>Alarm History</English>
+    <中文>異警履歷</中文>
+    <にほんご>異常な歴史</にほんご>
+  </label>
+  <label>
+    <vsname>radGroupBox5</vsname>
+    <English>Machine</English>
+    <中文>機台</中文>
+    <にほんご>J-radGroupBox5</にほんご>
+  </label>
+  <label>
+    <vsname>radLabel19</vsname>
+    <English>Machine</English>
+    <中文>機台</中文>
+    <にほんご>J-radLabel19</にほんご>
+  </label>
+  <label>
+    <vsname>radioButton_almHistorySingle</vsname>
+    <English>One</English>
+    <中文>單選</中文>
+    <にほんご>J-radRadioButton4</にほんご>
+  </label>
+  <label>
+    <vsname>radioButton_almHistoryMulti</vsname>
+    <English>Multi-</English>
+    <中文>多選</中文>
+    <にほんご>J-radRadButton3</にほんご>
+  </label>
+  <label>
+    <vsname>radGroupBox6</vsname>
+    <English>Time Interval</English>
+    <中文>異警時間</中文>
+    <にほんご>J-radGroupBox6</にほんご>
+  </label>
+  <label>
+    <vsname>radLabel20</vsname>
+    <English>Time Interval</English>
+    <中文>異警時間</中文>
+    <にほんご>J-radLabel20</にほんご>
+  </label>
+  <label>
+    <vsname>radRadioButton6</vsname>
+    <English>Today</English>
+    <中文>當日</中文>
+    <にほんご>J-radRadioButton6</にほんご>
+  </label>
+  <label>
+    <vsname>radRadioButton5</vsname>
+    <English>This Week</English>
+    <中文>本周</中文>
+    <にほんご>J-radRadButton5</にほんご>
+  </label>
+  <label>
+    <vsname>radRadioButton19</vsname>
+    <English>Self-Defined</English>
+    <中文>自定義</中文>
+    <にほんご>J-radRadioButton19</にほんご>
+  </label>
+  <label>
+    <vsname>radLabel16</vsname>
+    <English>From</English>
+    <中文>從</中文>
+    <にほんご>J-radLabel16</にほんご>
+  </label>
+  <label>
+    <vsname>radLabel15</vsname>
+    <English>To</English>
+    <中文>到</中文>
+    <にほんご>J-radLabel15</にほんご>
+  </label>
+  <label>
+    <vsname>radLabel21</vsname>
+    <English></English>
+    <中文>列印資料</中文>
+    <にほんご>J-radLabel21</にほんご>
+  </label>
+  <label>
+    <vsname>button_almHistoryShow</vsname>
+    <English>Show</English>
+    <中文>列印表格</中文>
+    <にほんご>J-radButton24</にほんご>
+  </label>
+  <label>
+    <vsname>button_alarmHistoryExport</vsname>
+    <English>Export</English>
+    <中文>匯出檔案</中文>
+    <にほんご>J-radButton22</にほんご>
+  </label>
+  <label>
+    <vsname>tabPage1</vsname>
+    <English>Alarm History</English>
+    <中文>歷史紀錄</中文>
+    <にほんご>J-tabPage1</にほんご>
+  </label>
+  <label>
+    <vsname>tabPage2</vsname>
+    <English>Statistics</English>
+    <中文>異警統計</中文>
+    <にほんご>J-tabPage2</にほんご>
+  </label>
+  
+  <!-- Page2 control items -->
+  <!--統計-->
+  <label>
+    <vsname>radPageViewPage2</vsname>
+    <English>Statistics</English>
+    <中文>統計</中文>
+    <にほんご>統計</にほんご>
+  </label>
+  <label>
+    <vsname>radGroupBox2</vsname>
+    <English>Machine</English>
+    <中文>機台</中文>
+    <にほんご>J-radGroupBox2</にほんご>
+  </label>
+  <label>
+    <vsname>radLabel4</vsname>
+    <English>Machine</English>
+    <中文>機台</中文>
+    <にほんご>J-radLabel4</にほんご>
+  </label>
+  <label>
+    <vsname>radioButton_utilSingleMachine</vsname>
+    <English>One</English>
+    <中文>單選</中文>
+    <にほんご>J-radRadioButton1</にほんご>
+  </label>
+  <label>
+    <vsname>radioButton_utilMultiMachine</vsname>
+    <English>Multi-</English>
+    <中文>多選</中文>
+    <にほんご>J-radRadButton2</にほんご>
+  </label>
+  <label>
+    <vsname>radGroupBox3</vsname>
+    <English>Display Category</English>
+    <中文>顯示方式</中文>
+    <にほんご>J-radGroupBox3</にほんご>
+  </label>
+  <label>
+    <vsname>radLabel5</vsname>
+    <English>Type of Charts</English>
+    <中文>顯示方式</中文>
+    <にほんご>J-radLabel5</にほんご>
+  </label>
+  <label>
+    <vsname>radioButton_util_typeList</vsname>
+    <English>Table</English>
+    <中文>列表</中文>
+    <にほんご>J-radRadioButton8</にほんご>
+  </label>
+  <label>
+    <vsname>radioButton_util_typeBar</vsname>
+    <English>Bar Chart</English>
+    <中文>長條圖</中文>
+    <にほんご>J-radRadioButton7</にほんご>
+  </label>
+  <label>
+    <vsname>radioButton_util_typePie</vsname>
+    <English>Pie Chart</English>
+    <中文>圓餅圖</中文>
+    <にほんご>J-radRadioButton18</にほんご>
+  </label>
+  <label>
+    <vsname>radGroupBox4</vsname>
+    <English>Time Interval</English>
+    <中文>時間區間</中文>
+    <にほんご>J-radGroupBox4</にほんご>
+  </label>
+  <label>
+    <vsname>radLabel6</vsname>
+    <English>Time Interval</English>
+    <中文>時間區間</中文>
+    <にほんご>J-radLabel6</にほんご>
+  </label>
+  <label>
+    <vsname>radioButton_today</vsname>
+    <English>Today</English>
+    <中文>今日</中文>
+    <にほんご>J-radRadioButton10</にほんご>
+  </label>
+  <label>
+    <vsname>radioButton_selfDefined</vsname>
+    <English>Self-Defined</English>
+    <中文>時間區間</中文>
+    <にほんご>J-radRadioButton9</にほんご>
+  </label>
+  <label>
+    <vsname>radLabel12</vsname>
+    <English>From</English>
+    <中文>從</中文>
+    <にほんご>J-radLabel12</にほんご>
+  </label>
+  <label>
+    <vsname>radLabel13</vsname>
+    <English>To</English>
+    <中文>到</中文>
+    <にほんご>J-radLabel13</にほんご>
+  </label>
+  <label>
+    <vsname>radLabel53</vsname>
+    <English>Effective Time</English>
+    <中文>有效時間</中文>
+    <にほんご>J-radLabel53</にほんご>
+  </label>
+  <label>
+    <vsname>radLabel54</vsname>
+    <English>From</English>
+    <中文>從</中文>
+    <にほんご>J-radLabel54</にほんご>
+  </label>
+  <label>
+    <vsname>radLabel55</vsname>
+    <English>To</English>
+    <中文>到</中文>
+    <にほんご>J-radLabel55</にほんご>
+  </label>
+  
+  <label>
+    <vsname>radLabel56</vsname>
+    <English>Rest Time</English>
+    <中文>休息長度</中文>
+    <にほんご>J-radLabel56</にほんご>
+  </label>
+  <label>
+    <vsname>radLabel7</vsname>
+    <English></English>
+    <中文>顯示</中文>
+    <にほんご>J-radLabel7</にほんご>
+  </label>
+  <label>
+    <vsname>button_utilShowChart</vsname>
+    <English>Show</English>
+    <中文>顯示圖表</中文>
+    <にほんご>J-radButton19</にほんご>
+  </label>
+  <label>
+    <vsname>button_utilExport</vsname>
+    <English>Export</English>
+    <中文>匯出檔案</中文>
+    <にほんご>J-radButton35</にほんご>
+  </label>
+  <label>
+    <vsname>radLabel8</vsname>
+    <English>Running</English>
+    <中文>運轉中</中文>
+    <にほんご>J-radLabel8</にほんご>
+  </label>
+  <label>
+    <vsname>radLabel9</vsname>
+    <English>Preparing</English>
+    <中文>準備中</中文>
+    <にほんご>J-radLabel9</にほんご>
+  </label>
+  <label>
+    <vsname>radLabel10</vsname>
+    <English>Warning</English>
+    <中文>異警</中文>
+    <にほんご>J-radLabel10</にほんご>
+  </label>
+  <label>
+    <vsname>radLabel11</vsname>
+    <English>Idle</English>
+    <中文>閒置中</中文>
+    <にほんご>J-radLabel11</にほんご>
+  </label>
+  <label>
+    <vsname>radLabel14</vsname>
+    <English>Offline</English>
+    <中文>離線</中文>
+    <にほんご>J-radLabel14</にほんご>
+  </label>
+  <label>
+    <vsname>tabPage3</vsname>
+    <English>Utilization</English>
+    <中文>稼動率</中文>
+    <にほんご>J-tabPage3</にほんご>
+  </label>
+  <label>
+    <vsname>tabPage4</vsname>
+    <English>Performance</English>
+    <中文>人員績效</中文>
+    <にほんご>J-tabPage4</にほんご>
+  </label>
+  <label>
+    <vsname>radGroupBox7</vsname>
+    <English>Sub-Searching</English>
+    <中文>搜尋分類</中文>
+    <にほんご>J-radGroupBox7</にほんご>
+  </label>
+  <label>
+    <vsname>radLabel25</vsname>
+    <English>Sub-Searching</English>
+    <中文>搜尋分類</中文>
+    <にほんご>J-radLabel25</にほんご>
+  </label>
+  <label>
+    <vsname>radioButton_perfMachine</vsname>
+    <English>Machine</English>
+    <中文>機台</中文>
+    <にほんご>J-radRadioButton12</にほんご>
+  </label>
+  <label>
+    <vsname>radioButton_perfOperator</vsname>
+    <English>Operator</English>
+    <中文>操作者</中文>
+    <にほんご>J-radRadioButton11</にほんご>
+  </label>
+  <label>
+    <vsname>radGroupBox9</vsname>
+    <English>Searching type</English>
+    <中文>查詢型態</中文>
+    <にほんご>J-radGroupBox9</にほんご>
+  </label>
+  <label>
+    <vsname>radLabel30</vsname>
+    <English>Search by</English>
+    <中文>查詢型態</中文>
+    <にほんご>J-radLabel30</にほんご>
+  </label>
+  <label>
+    <vsname>radioButton_perfSingle</vsname>
+    <English>One</English>
+    <中文>單選</中文>
+    <にほんご>J-radRadioButton16</にほんご>
+  </label>
+  <label>
+    <vsname>radioButton_perfMulti</vsname>
+    <English>Multi-</English>
+    <中文>多選</中文>
+    <にほんご>J-radRadButton15</にほんご>
+  </label>
+  <label>
+    <vsname>radGroupBox8</vsname>
+    <English>Time Interval</English>
+    <中文>查詢日期</中文>
+    <にほんご>J-radGroupBox8</にほんご>
+  </label>
+  <label>
+    <vsname>radLabel29</vsname>
+    <English>Time Interval</English>
+    <中文>查詢日期</中文>
+    <にほんご>J-radLabel29</にほんご>
+  </label>
+  <label>
+    <vsname>radioButton_perfToday</vsname>
+    <English>Today</English>
+    <中文>今日</中文>
+    <にほんご>J-radRadioButton14</にほんご>
+  </label>
+  <label>
+    <vsname>radioButton_perfSelfDefined</vsname>
+    <English>Self-Defined</English>
+    <中文>時間區間</中文>
+    <にほんご>J-radRadioButton13</にほんご>
+  </label>
+  <label>
+    <vsname>radLabel28</vsname>
+    <English>From</English>
+    <中文>從</中文>
+    <にほんご>J-radLabel28</にほんご>
+  </label>
+  <label>
+    <vsname>radLabel27</vsname>
+    <English>To</English>
+    <中文>到</中文>
+    <にほんご>J-radLabel27</にほんご>
+  </label>
+  <label>
+    <vsname>radLabel59</vsname>
+    <English>Expected Amount</English>
+    <中文>預期數量</中文>
+    <にほんご>J-radLabel59</にほんご>
+  </label>
+  <label>
+    <vsname>radLabel26</vsname>
+    <English></English>
+    <中文>繪製資料</中文>
+    <にほんご>J-radLabel26</にほんご>
+  </label>
+  <label>
+    <vsname>button_perfShowChart</vsname>
+    <English>Show</English>
+    <中文>顯示資料</中文>
+    <にほんご>J-radButton26</にほんご>
+  </label>
+  <label>
+    <vsname>button_perfExport</vsname>
+    <English>Export</English>
+    <中文>匯出檔案</中文>
+    <にほんご>J-radButton25</にほんご>
+  </label>
+  <label>
+    <vsname>button_perfExpectedQuantity</vsname>
+    <English>Expected QTY</English>
+    <中文>預期數量</中文>
+    <にほんご>J-radButton25</にほんご>
+  </label>
+  
+  <!-- Page11 control items -->
+  <!--設定-->
+  <label>
+    <vsname>radPageViewPage11</vsname>
+    <English>Setting</English>
+    <中文>設定</中文>
+    <にほんご>設定</にほんご>
+  </label>
+
+  <label>
+    <vsname>label365</vsname>
+    <English>Machine Connection</English>
+    <中文>連線設定</中文>
+    <にほんご>J-label365</にほんご>
+  </label>
+  
+  <label>
+    <vsname>label366</vsname>
+    <English>Machines</English>
+    <中文>機台設定</中文>
+    <にほんご>J-label366</にほんご>
+  </label>
+  
+  <label>
+    <vsname>label367</vsname>
+    <English>Workers</English>
+    <中文>人員設定</中文>
+    <にほんご>J-label367</にほんご>
+  </label>
+  
+  <label>
+    <vsname>label368</vsname>
+    <English>E-mail</English>
+    <中文>電郵設定</中文>
+    <にほんご>J-label368</にほんご>
+  </label>
+  
+  <label>
+    <vsname>label369</vsname>
+    <English>Export Directory</English>
+    <中文>輸出設定</中文>
+    <にほんご>J-label369</にほんご>
+  </label>
+  
+  <label>
+    <vsname>button_settingMachine</vsname>
+    <English>Update</English>
+    <中文>更新</中文>
+    <にほんご>J-radButton1</にほんご>
+  </label>
+  
+  <label>
+    <vsname>button_setting_Staff</vsname>
+    <English>Update</English>
+    <中文>更新</中文>
+    <にほんご>J-radButton34</にほんご>
+  </label>
+
+  <label>
+    <vsname>label284</vsname>
+    <English>To:</English>
+    <中文>傳送至:</中文>
+    <にほんご>J-label284</にほんご>
+  </label>
+  <label>
+    <vsname>label301</vsname>
+    <English>CC:</English>
+    <中文>副本:</中文>
+    <にほんご>J-label301</にほんご>
+  </label>
+  <label>
+    <vsname>label302</vsname>
+    <English>Subject:</English>
+    <中文>主旨:</中文>
+    <にほんご>J-label302</にほんご>
+  </label>
+  <label>
+    <vsname>label303</vsname>
+    <English>Account:</English>
+    <中文>帳號:</中文>
+    <にほんご>J-label303</にほんご>
+  </label>
+  <label>
+    <vsname>label304</vsname>
+    <English>Password:</English>
+    <中文>密碼:</中文>
+    <にほんご>J-label304</にほんご>
+  </label>
+  <label>
+    <vsname>label305</vsname>
+    <English>Port:</English>
+    <中文>Port:</中文>
+    <にほんご>J-label305</にほんご>
+  </label>
+  <label>
+    <vsname>label306</vsname>
+    <English>SMTP:</English>
+    <中文>SMTP:</中文>
+    <にほんご>J-label306</にほんご>
+  </label>
+  <label>
+    <vsname>checkBox2</vsname>
+    <English>Alarm email</English>
+    <中文>主動寄送</中文>
+    <にほんご>J-checkBox2</にほんご>
+  </label>
+  <label>
+    <vsname>label359</vsname>
+    <English>Path:</English>
+    <中文>匯出資料夾:</中文>
+    <にほんご>J-label359</にほんご>
+  </label>
+  <label>
+    <vsname>radButton36</vsname>
+    <English>Test</English>
+    <中文>測試</中文>
+    <にほんご>J-radButton36</にほんご>
+  </label>
+  
+  <!-- Page12 control items -->
+  <!--多資訊狀態-->
+  <label>
+    <vsname>radPageViewPage12</vsname>
+    <English>Monitoring</English>
+    <中文>多資訊狀態</中文>
+    <にほんご>J-radPageViewPage12</にほんご>
+  </label>
+
+  <label>
+    <vsname>label318</vsname>
+    <English>Actual Position (Absolute)</English>
+    <中文>當前位置（絕對座標）</中文>
+    <にほんご>J-label318</にほんご>
+  </label>
+
+  <label>
+    <vsname>label319</vsname>
+    <English>Distance to Go</English>
+    <中文>剩餘移動量</中文>
+    <にほんご>J-label319</にほんご>
+  </label>
+
+  <label>
+    <vsname>label320</vsname>
+    <English>Machine</English>
+    <中文>機械座標</中文>
+    <にほんご>J-label320</にほんご>
+  </label>
+
+  <label>
+    <vsname>label321</vsname>
+    <English>Relative</English>
+    <中文>相對座標</中文>
+    <にほんご>J-label321</にほんご>
+  </label>
+
+  <label>
+    <vsname>label322</vsname>
+    <English>Code</English>
+    <中文>程式</中文>
+    <にほんご>J-label322</にほんご>
+  </label>
+
+  <label>
+    <vsname>label346</vsname>
+    <English>E-label346</English>
+    <中文>主軸負載</中文>
+    <にほんご>J-label346</にほんご>
+  </label>
+
+  <label>
+    <vsname>label326</vsname>
+    <English>Wk. Current</English>
+    <中文>主軸負載</中文>
+    <にほんご>J-label326</にほんご>
+  </label>
+
+  <label>
+    <vsname>label327</vsname>
+    <English>Run Time</English>
+    <中文>運轉時間</中文>
+    <にほんご>J-label327</にほんご>
+  </label>
+
+  <label>
+    <vsname>label328</vsname>
+    <English>Cycle Time</English>
+    <中文>循環時間</中文>
+    <にほんご>J-label328</にほんご>
+  </label>
+  
+  <label>
+    <vsname>label335</vsname>
+    <English>Load</English>
+    <中文>負載</中文>
+    <にほんご>J-label335</にほんご>
+  </label>
+
+  <label>
+    <vsname>label336</vsname>
+    <English>Load</English>
+    <中文>負載</中文>
+    <にほんご>J-label336</にほんご>
+  </label>
+
+  <label>
+    <vsname>label337</vsname>
+    <English>Load</English>
+    <中文>負載</中文>
+    <にほんご>J-label337</にほんご>
+  </label>
+
+  <label>
+    <vsname>label338</vsname>
+    <English>Load</English>
+    <中文>負載</中文>
+    <にほんご>J-label338</にほんご>
+  </label>
+
+  <label>
+    <vsname>label339</vsname>
+    <English>Load</English>
+    <中文>負載</中文>
+    <にほんご>J-label339</にほんご>
+  </label>
+
+  <label>
+    <vsname>button2</vsname>
+    <English>Next Page</English>
+    <中文>次頁</中文>
+    <にほんご>J-button2</にほんご>
+  </label>
+
+  <label>
+    <vsname>button4</vsname>
+    <English>Next Page</English>
+    <中文>次頁</中文>
+    <にほんご>J-button4</にほんご>
+  </label>
+
+  <label>
+    <vsname>label353</vsname>
+    <English>FEEDRATE OVERRIDE</English>
+    <中文>進給倍率</中文>
+    <にほんご>J-label353</にほんご>
+  </label>
+
+  <label>
+    <vsname>label354</vsname>
+    <English>RAPID OVERRIDE</English>
+    <中文>快進倍率</中文>
+    <にほんご>J-label354</にほんご>
+  </label>
+
+  <label>
+    <vsname>label355</vsname>
+    <English>SPINDLE OVERRIDE</English>
+    <中文>主軸倍率</中文>
+    <にほんご>J-label355</にほんご>
+  </label>
+
+  <label>
+    <vsname>label329</vsname>
+    <English>MODE SELECT</English>
+    <中文>模式選擇</中文>
+    <にほんご>J-label329</にほんご>
+  </label>
+
+  <!-- Page4 control items -->
+  <label>
+    <vsname>radPageViewPage4</vsname>
+    <English>E-radPageViewPage4</English>
+    <中文>C-radPageViewPage4</中文>
+    <にほんご>J-radPageViewPage4</にほんご>
+  </label>
+
+  <!-- Page10 control items -->
+  <label>
+    <vsname>radPageViewPage10</vsname>
+    <English>Alarm State</English>
+    <中文>異警狀態</中文>
+    <にほんご>J-radPageViewPage10</にほんご>
+  </label>
+
+  <label>
+    <vsname>label363</vsname>
+    <English>Alarm Message</English>
+    <中文>異警</中文>
+    <にほんご>J-label363</にほんご>
+  </label>
+
+  <label>
+    <vsname>label364</vsname>
+    <English>Operator Message</English>
+    <中文>操作者訊息</中文>
+    <にほんご>J-label364</にほんご>
+  </label>
+
+  <!-- Page13 control items -->
+  <label>
+    <vsname>radPageViewPage13</vsname>
+    <English>E-radPageViewPage13</English>
+    <中文>C-radPageViewPage13</中文>
+    <にほんご>J-radPageViewPage13</にほんご>
+  </label>
+
+  <!-- Page5 control items -->
+  <label>
+    <vsname>radPageViewPage5</vsname>
+    <English>File Transfer</English>
+    <中文>檔案傳輸</中文>
+    <にほんご>J-radPageViewPage5</にほんご>
+  </label>
+
+  <label>
+    <vsname>label360</vsname>
+    <English>PC</English>
+    <中文>電腦</中文>
+    <にほんご>J-PC</にほんご>
+  </label>
+
+  <label>
+    <vsname>label361</vsname>
+    <English>CNC</English>
+    <中文>機台</中文>
+    <にほんご>J-CNC</にほんご>
+  </label>
+  
+  <label>
+    <vsname>PCDownload</vsname>
+    <English>Download</English>
+    <中文>下載</中文>
+    <にほんご>J-CNC</にほんご>
+  </label>
+  
+  <label>
+    <vsname>PCDel</vsname>
+    <English>Delete</English>
+    <中文>刪除</中文>
+    <にほんご>J-CNC</にほんご>
+  </label>
+  
+  <label>
+    <vsname>PCRename</vsname>
+    <English>Rename</English>
+    <中文>重新命名</中文>
+    <にほんご>J-CNC</にほんご>
+  </label>
+  
+  <label>
+    <vsname>PCCreateFolder</vsname>
+    <English>Create New Folder</English>
+    <中文>新增資料夾</中文>
+    <にほんご>J-CNC</にほんご>
+  </label>
+  <label>
+    <vsname>CNCUploadFile</vsname>
+    <English>Upload</English>
+    <中文>上傳</中文>
+    <にほんご>J-CNC</にほんご>
+  </label>
+  
+  <label>
+    <vsname>CNCDelPrg</vsname>
+    <English>Delete</English>
+    <中文>刪除</中文>
+    <にほんご>J-CNC</にほんご>
+  </label>
+  
+  <label>
+    <vsname>CNCRename</vsname>
+    <English>Rename</English>
+    <中文>重新命名</中文>
+    <にほんご>J-CNC</にほんご>
+  </label>
+  
+  <label>
+    <vsname>CNCCreatFolder</vsname>
+    <English>Create New Folder</English>
+    <中文>新增資料夾</中文>
+    <にほんご>J-CNC</にほんご>
+  </label>
+  <!-- Page13 control items -->
+  <label>
+    <vsname>radPageViewPage6</vsname>
+    <English>E-book Reader</English>
+    <中文>手冊查閱</中文>
+    <にほんご>J-radPageViewPage6</にほんご>
+  </label>
+
+  
+  <!-- other display string -->
+  <!--
+  <label>
+    <vsname>string_key1</vsname>
+    <English>English_Value1</English>
+    <中文>中文_Value1</中文>
+    <にほんご>J_Value1</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_key2</vsname>
+    <English>English_Value2</English>
+    <中文>中文_Value2</中文>
+    <にほんご>J_Value2</にほんご>
+  </label>
+  
+  <label>
+    <vsname>string_key3</vsname>
+    <English>English_Value3</English>
+    <中文>中文_Value3</中文>
+    <にほんご>J_Value3</にほんご>
+  </label>
+  
+  <label>
+    <vsname>string_key4</vsname>
+    <English>English_Value4</English>
+    <中文>中文_Value4</中文>
+    <にほんご>J_Value4</にほんご>
+  </label>
+  
+  <label>
+    <vsname>string_key5</vsname>
+    <English>English_Value5</English>
+    <中文>中文_Value5</中文>
+    <にほんご>J_Value5</にほんご>
+  </label>
+  
+  <label>
+    <vsname>string_key6</vsname>
+    <English>English_Value6</English>
+    <中文>中文_Value6</中文>
+    <にほんご>J_Value6</にほんご>
+  </label>
+  
+  <label>
+    <vsname>string_key7</vsname>
+    <English>English_Value7</English>
+    <中文>中文_Value7</中文>
+    <にほんご>J_Value7</にほんご>
+  </label>
+  
+  <label>
+    <vsname>string_key8</vsname>
+    <English>English_Value8</English>
+    <中文>中文_Value8</中文>
+    <にほんご>J_Value8</にほんご>
+  </label>
+  
+  <label>
+    <vsname>string_key9</vsname>
+    <English>English_Value9</English>
+    <中文>中文_Value9</中文>
+    <にほんご>J_Value9</にほんご>
+  </label>
+  
+  <label>
+    <vsname>string_key10</vsname>
+    <English>English_Value10</English>
+    <中文>中文_Value10</中文>
+    <にほんご>J_Value10</にほんご>
+  </label>
+-->
+  
+  <label>
+    <vsname>string_page14_string1</vsname>
+    <English>User's photo doesn't exist.</English>
+    <中文>使用者的照片不存在。</中文>
+    <にほんご>JP14_1</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page14_string2</vsname>
+    <English>Account/Password doesn't exist.</English>
+    <中文>帳號或密碼不存在。</中文>
+    <にほんご>JP14_2</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page14_string3</vsname>
+    <English>Connect</English>
+    <中文>連線</中文>
+    <にほんご>JP14_3</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page14_string4</vsname>
+    <English>Disconnect</English>
+    <中文>斷線</中文>
+    <にほんご>JP14_4</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page14_string5</vsname>
+    <English>Others</English>
+    <中文>其他</中文>
+    <にほんご>JP14_5</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page14_msgboxstring1</vsname>
+    <English>User's photo loading error.</English>
+    <中文>載入使用者照片檔案錯誤。</中文>
+    <にほんご>JP14_ms1</にほんご>
+  </label>
+  
+  <label>
+    <vsname>string_page3_string1</vsname>
+    <English>Offline</English>
+    <中文>離線中</中文>
+    <にほんご>JP3_1</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page3_string2</vsname>
+    <English>Idle</English>
+    <中文>閒置中</中文>
+    <にほんご>JP3_2</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page3_string3</vsname>
+    <English>Running</English>
+    <中文>運轉中</中文>
+    <にほんご>JP3_3</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page3_string4</vsname>
+    <English>Preparing</English>
+    <中文>準備中</中文>
+    <にほんご>JP3_4</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page3_string5</vsname>
+    <English>Warning</English>
+    <中文>異警中</中文>
+    <にほんご>JP3_5</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page1_string1</vsname>
+    <English>Machine No.</English>
+    <中文>機台編號</中文>
+    <にほんご>JP1_1</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page1_string2</vsname>
+    <English>Alarm No.</English>
+    <中文>異警號碼</中文>
+    <にほんご>JP1_2</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page1_string3</vsname>
+    <English>Alarm Message</English>
+    <中文>異警訊息</中文>
+    <にほんご>JP1_3</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page1_string4</vsname>
+    <English>Type</English>
+    <!--應不是異警次號碼，而是型式-->
+    <中文>異警次號碼</中文>
+    <にほんご>JP1_4</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page1_string5</vsname>
+    <English>Program</English>
+    <中文>程式名稱</中文>
+    <にほんご>JP1_5</にほんご>
+  </label>
+  
+  <label>
+    <vsname>string_page1_string6</vsname>
+    <English>Block</English>
+    <中文>單節號</中文>
+    <にほんご>JP1_6</にほんご>
+  </label>
+  
+  <label>
+    <vsname>string_page1_string7</vsname>
+    <English>Tool No.</English>
+    <中文>刀具號碼</中文>
+    <にほんご>JP1_7</にほんご>
+  </label>
+  
+  <label>
+    <vsname>string_page1_string8</vsname>
+    <English>Timestamp</English>
+    <中文>發生時間</中文>
+    <にほんご>JP1_8</にほんご>
+  </label>
+  
+  <label>
+    <vsname>string_page1_string9</vsname>
+    <English>Alarm No.</English>
+    <中文>異警號碼</中文>
+    <にほんご>JP1_9</にほんご>
+  </label>
+  
+  <label>
+    <vsname>string_page1_string10</vsname>
+    <English>Count</English>
+    <中文>發生次數</中文>
+    <にほんご>JP1_10</にほんご>
+  </label>
+  
+   <label>
+    <vsname>string_page1_excelstring1</vsname>
+    <English>Chosen Machine(s)</English>
+    <中文>機台</中文>
+    <にほんご>JP1_exl1</にほんご>
+  </label>
+    
+  <label>
+    <vsname>string_page1_excelstring2</vsname>
+    <English>Start Date</English>
+    <中文>起始日期</中文>
+    <にほんご>JP1_exl2</にほんご>
+  </label>
+    
+   <label>
+    <vsname>string_page1_excelstring3</vsname>
+    <English>End Date</English>
+    <中文>結束日期</中文>
+    <にほんご>JP1_exl3</にほんご>
+  </label>
+    
+  
+  <label>
+    <vsname>string_page2_string1</vsname>
+    <English>Machine No.</English>
+    <中文>機台編號</中文>
+    <にほんご>JP2_1</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page2_string2</vsname>
+    <English>Worker No.</English>
+    <中文>員工編號</中文>
+    <にほんご>JP2_2</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page2_string3</vsname>
+    <English>Timestamp</English>
+    <中文>發生時間</中文>
+    <にほんご>JP2_3</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page2_string4</vsname>
+    <English>Program</English>
+    <中文>程式號碼</中文>
+    <にほんご>JP2_4</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page2_string5</vsname>
+    <English>Total Parts Count</English>
+    <中文>工件總數</中文>
+    <にほんご>JP2_5</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page2_string6</vsname>
+    <English>State</English>
+    <中文>監控狀態</中文>
+    <にほんご>JP2_6</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page2_string7</vsname>
+    <English>Offline</English>
+    <中文>離線中</中文>
+    <にほんご>JP2_7</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page2_string8</vsname>
+    <English>Idle</English>
+    <中文>閒置中</中文>
+    <にほんご>JP2_8</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page2_string9</vsname>
+    <English>Running</English>
+    <中文>運轉中</中文>
+    <にほんご>JP2_9</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page2_string10</vsname>
+    <English>Preparing</English>
+    <中文>準備中</中文>
+    <にほんご>JP2_10</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page2_string11</vsname>
+    <English>Warning</English>
+    <中文>異警中</中文>
+    <にほんご>JP2_11</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page2_string12</vsname>
+    <English>Application OFF</English>
+    <中文>軟體結束</中文>
+    <にほんご>JP2_12</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page2_string13</vsname>
+    <English>Application ON</English>
+    <中文>軟體開啟</中文>
+    <にほんご>JP2_13</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page2_string14</vsname>
+    <English>Machine No.</English>
+    <中文>機台編號</中文>
+    <にほんご>JP2_14</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page2_string15</vsname>
+    <English>Parts Count</English>
+    <中文>加工數量</中文>
+    <にほんご>JP2_15</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page2_string16</vsname>
+    <English>Expected Amount</English>
+    <中文>預期數量</中文>
+    <にほんご>JP2_16</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page2_string17</vsname>
+    <English>Parts Count</English>
+    <中文>實際數量</中文>
+    <にほんご>JP2_17</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page2_string18</vsname>
+    <English>Worker's Name</English>
+    <中文>人員姓名</中文>
+    <にほんご>JP2_18</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page2_string19</vsname>
+    <English>Parts Count</English>
+    <中文>工件數量</中文>
+    <にほんご>JP2_19</にほんご>
+  </label>
+  <!--稼動率匯出檔案-->
+  <label>
+    <vsname>string_page2_excelstring1</vsname>
+    <English>Machine(s)</English>
+    <中文>選擇機台</中文>
+    <にほんご>JP2_exl1</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page2_excelstring2</vsname>
+    <English>Start Date</English>
+    <中文>起始日期</中文>
+    <にほんご>JP2_exl2</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page2_excelstring3</vsname>
+    <English>End Date</English>
+    <中文>結束日期</中文>
+    <にほんご>JP2_exl3</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page2_excelstring4</vsname>
+    <English>Start Time</English>
+    <中文>起始時間</中文>
+    <にほんご>JP2_exl4</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page2_excelstring5</vsname>
+    <English>End Time</English>
+    <中文>終止時間</中文>
+    <にほんご>JP2_exl5</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page2_excelstring6</vsname>
+    <English>Rest Time</English>
+    <中文>設定休息長度</中文>
+    <にほんご>JP2_exl6</にほんご>
+  </label>
+    
+  <label>
+    <vsname>string_page2_excelstring7</vsname>
+    <English>Machine(s)</English>
+    <中文>選擇機台</中文>
+    <にほんご>JP2_exl7</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page2_excelstring8</vsname>
+    <English>Start Date</English>
+    <中文>起始日期</中文>
+    <にほんご>JP2_exl8</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page2_excelstring9</vsname>
+    <English>End Date</English>
+    <中文>結束日期</中文>
+    <にほんご>JP2_exl9</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page2_excelstring20</vsname>
+    <English>Worker(s)</English>
+    <中文>選擇人員</中文>
+    <にほんご>JP2_ex20</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page2_excelstring21</vsname>
+    <English>Start Date</English>
+    <中文>起始日期</中文>
+    <にほんご>JP2_ex21</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page2_excelstring22</vsname>
+    <English>End Date</English>
+    <中文>結束日期</中文>
+    <にほんご>JP2_ex22</にほんご>
+  </label>
+
+  <label>
+	<vsname>string_page2_excelstring23</vsname>
+    <English>En2_ex23</English>
+    <中文>總時間</中文>
+    <にほんご>JP2_ex23</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page2_excelstring24</vsname>
+    <English>En2_ex24</English>
+    <中文>機台名稱</中文>
+    <にほんご>JP2_ex24</にほんご>
+  </label>
+
+  <label>								   
+	<vsname>string_page2_msgboxstring1</vsname>
+    <English>The start date is later than the end date.</English>
+    <中文>開始日期大於結束日期</中文>
+    <にほんご>JP2_ms1</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page2_msgboxstring2</vsname>
+    <English>The start time is later than the end time.</English>
+    <中文>開始時間大於結束時間</中文>
+    <にほんご>JP2_ms2</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page2_msgboxstring3</vsname>
+    <English>The rest time is more than the chosen time.</English>
+    <中文>休息長度大於選擇時段</中文>
+    <にほんご>JP2_ms3</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page2_msgboxstring4</vsname>
+    <English>The start time is the same as the end time.</English>
+    <中文>開始時間等於結束時間</中文>
+    <にほんご>JP2_ms4</にほんご>
+  </label>
+  
+  <label>
+    <vsname>string_page12_string1</vsname>
+    <English>Spindle Load</English>
+    <中文>主軸負載</中文>
+    <にほんご>JP12_1</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page10_string1</vsname>
+    <English>Machine Name</English>
+    <中文>機台名稱</中文>
+    <にほんご>JP10_1</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page10_string2</vsname>
+    <English>Alarm No.</English>
+    <中文>異警號碼</中文>
+    <にほんご>JP10_2</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page10_string3</vsname>
+    <English>Alarm Message</English>
+    <中文>異警訊息</中文>
+    <にほんご>JP10_3</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page10_string4</vsname>
+    <English>Type</English>
+    <中文>異警次號碼</中文><!--應為型式-->
+    <にほんご>JP10_4</にほんご>
+  </label>
+  
+  <label>
+    <vsname>string_page10_string5</vsname>
+    <English>Machine Name</English>
+    <中文>機台名稱</中文>
+    <にほんご>JP10_5</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page10_string6</vsname>
+    <English>Message No.</English>
+    <中文>信息號碼</中文>
+    <にほんご>JP10_6</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page10_string7</vsname>
+    <English>Message</English>
+    <中文>信息資訊</中文>
+    <にほんご>JP10_7</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page10_string8</vsname>
+    <English>Type</English>
+    <中文>信息次號碼</中文><!--應為型式-->
+    <にほんご>JP10_8</にほんご>
+  </label>
+<!-- TODO -->
+<!-- 檔案傳輸錯誤訊息 -->
+  <label>
+    <vsname>string_page5_string1</vsname>
+    <English>En5_1</English>
+    <中文>複製資料夾層級太深 無法複製。</中文>
+    <にほんご>JP5_1</にほんご>
+  </label>
+  <label>
+    <vsname>string_page5_string2</vsname>
+    <English>Format for file/folder error.</English>
+    <中文>文件/文件夾格式錯誤。</中文>
+    <にほんご>JP5_2</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string3</vsname>
+    <English>Specified folder cannot be found.</English>
+    <中文>找不到指定的資料夾。</中文>
+    <にほんご>JP5_3</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string4</vsname>
+    <English>Registered number of file is overflow.</English>
+    <中文>註冊文件數溢位。</中文>
+    <にほんご>JP5_4</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string5</vsname>
+    <English>Same file name has been registered.</English>
+    <中文>已有相同名稱的檔案。</中文>
+    <にほんご>JP5_5</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string6</vsname>
+    <English>Specified file/folder is selected on CNC side.</English>
+    <中文>指定的檔案/資料夾正在被機台端使用。</中文>
+    <にほんご>JP5_6</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string7</vsname>
+    <English>The making of file to specified folder is prohibited by the template program function.</English>
+    <中文>此資料夾禁止新增檔案。</中文>
+    <にほんご>JP5_7</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string8</vsname>
+    <English>The making of folder to specified folder is prohibited by the template program function.</English>
+    <中文>此資料夾禁止新增子資料夾。</中文>
+    <にほんご>JP5_8</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string9</vsname>
+    <English>The prohibited program name(.TEMPL) by the template program function is included in the specified folder.</English>
+    <中文>指定資料夾中有名稱含有.TEMPL的檔案。</中文>
+    <にほんご>JP5_9</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string10</vsname>
+    <English>Specified file/folder is prohibited from writing.</English>
+    <中文>CNC 禁止寫入指定的文件/文件夾。</中文>
+    <にほんご>JP5_10</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string11</vsname>
+    <English>Program registration area is full.</English>
+    <中文>CNC 儲存區已滿。</中文>
+    <にほんご>JP5_11</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string12</vsname>
+    <English>CNC is on execution.</English>
+    <中文>CNC 正在執行。</中文>
+    <にほんご>JP5_12</にほんご>
+  </label>
+  
+    <!-- <label> -->
+    <!-- <vsname>fileTransferErr_other</vsname> -->
+    <!-- <English>Unknown error occured.</English> -->
+    <!-- <中文>不明錯誤。</中文> -->
+    <!-- <にほんご>JP5_12</にほんご> -->
+  <!-- </label> -->
+
+  <label>
+    <vsname>string_page5_string13</vsname>
+    <English>The folder is already existed.</English>
+    <中文>此資料夾已經存在</中文>
+    <にほんご>JP5_13</にほんご>
+  </label>
+  
+<!-- TODO: 重複 -->
+  <label>
+    <vsname>string_page5_string14</vsname>
+    <English>En5_14</English>
+    <中文>文件/文件夾格式錯誤</中文>
+    <にほんご>JP5_14</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string15</vsname>
+    <English>En5_15</English>
+    <中文>找不到指定的文件/文件夾。</中文>
+    <にほんご>JP5_15</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string16</vsname>
+    <English>En5_16</English>
+    <中文>已註冊相同的文件名。</中文>
+    <にほんご>JP5_16</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string17</vsname>
+    <English>En5_17</English>
+    <中文>CNC端選擇指定的文件/文件夾。</中文>
+    <にほんご>JP5_17</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string18</vsname>
+    <English>En5_18</English>
+    <中文>模板程序功能禁止的程序名稱（.TEMPL）包含在指定文件夾中。</中文>
+    <にほんご>JP5_18</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string19</vsname>
+    <English>En5_19</English>
+    <中文>CNC 禁止寫入指定的文件/文件夾。</中文>
+    <にほんご>JP5_19</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string20</vsname>
+    <English>En5_20</English>
+    <中文>CNC 正在執行。</中文>
+    <にほんご>JP5_20</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string21</vsname>
+    <English>En5_21</English>
+    <中文>複製資料夾層級太深 無法複製。</中文>
+    <にほんご>JP5_21</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string22</vsname>
+    <English>En5_22</English>
+    <中文>文件/文件夾格式錯誤。</中文>
+    <にほんご>JP5_22</にほんご>
+  </label>
+  
+  <label>
+    <vsname>string_page5_string23</vsname>
+    <English>En5_23</English>
+    <中文>找不到指定的文件夾。</中文>
+    <にほんご>JP5_23</にほんご>
+  </label>
+  
+  <label>
+    <vsname>string_page5_string24</vsname>
+    <English>En5_24</English>
+    <中文>註冊文件數溢出。</中文>
+    <にほんご>JP5_24</にほんご>
+  </label>
+  
+  <label>
+    <vsname>string_page5_string25</vsname>
+    <English>En5_25</English>
+    <中文>CNC端選擇指定的文件/文件夾。</中文>
+    <にほんご>JP5_25</にほんご>
+  </label>
+  
+  <label>
+    <vsname>string_page5_string26</vsname>
+    <English>En5_26</English>
+    <中文>模板程序功能禁止將文件製作到指定文件夾。</中文>
+    <にほんご>JP5_26</にほんご>
+  </label>
+  
+  <label>
+    <vsname>string_page5_string27</vsname>
+    <English>En5_27</English>
+    <中文>模板程序功能禁止將文件夾製作到指定文件夾。</中文>
+    <にほんご>JP5_27</にほんご>
+  </label>
+  
+  <label>
+    <vsname>string_page5_string28</vsname>
+    <English>En5_28</English>
+    <中文>模板程序功能禁止的程序名稱（.TEMPL）包含在指定文件夾中。</中文>
+    <にほんご>JP5_28</にほんご>
+  </label>
+  
+  <label>
+    <vsname>string_page5_string29</vsname>
+    <English>En5_29</English>
+    <中文>CNC 禁止寫入指定的文件/文件夾。</中文>
+    <にほんご>JP5_29</にほんご>
+  </label>
+  
+  <label>
+    <vsname>string_page5_string30</vsname>
+    <English>En5_30</English>
+    <中文>CNC 儲存區已滿。</中文>
+    <にほんご>JP5_30</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string31</vsname>
+    <English>En5_31</English>
+    <中文>CNC 正在執行。</中文>
+    <にほんご>JP5_31</にほんご>
+  </label>
+<!-- 重複的結尾 -->
+  <label>
+    <vsname>string_page5_string32</vsname>
+    <English>En5_32</English>
+    <中文>此檔案無檔名格式</中文>
+    <にほんご>JP5_32</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string33</vsname>
+    <English>En5_33</English>
+    <中文>產生錯誤</中文>
+    <にほんご>JP5_33</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string34</vsname>
+    <English>En5_34</English>
+    <中文>產生錯誤</中文>
+    <にほんご>JP5_34</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string35</vsname>
+    <English>En5_35</English>
+    <中文>cnc_dwnstart4函數尚未執行</中文>
+    <にほんご>JP5_35</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string36</vsname>
+    <English>En5_36</English>
+    <中文>檢測到 NC 程序無法使用的字符</中文>
+    <にほんご>JP5_36</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string37</vsname>
+    <English>En5_37</English>
+    <中文>當 TV check 有效時，檢測到包含奇數個字符</中文>
+    <にほんご>JP5_37</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string38</vsname>
+    <English>En5_38</English>
+    <中文>註冊的程序數已滿</中文>
+    <にほんご>JP5_38</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string39</vsname>
+    <English>En5_39</English>
+    <中文>已經註冊了相同的程序編號</中文>
+    <にほんご>JP5_39</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string40</vsname>
+    <English>En5_40</English>
+    <中文>在 CNC 上選擇相同的程序號</中文>
+    <にほんご>JP5_40</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string41</vsname>
+    <English>En5_41</English>
+    <中文>CNC 側寫保護</中文>
+    <にほんご>JP5_41</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string42</vsname>
+    <English>En5_42</English>
+    <中文>內存溢出</中文>
+    <にほんご>JP5_42</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string43</vsname>
+    <English>En5_43</English>
+    <中文>CNC 執行被拒絕</中文>
+    <にほんご>JP5_43</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string44</vsname>
+    <English>En5_44</English>
+    <中文>報警狀態</中文>
+    <にほんご>JP5_44</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string45</vsname>
+    <English>En5_45</English>
+    <中文>文件/文件夾格式錯誤。</中文>
+    <にほんご>JP5_45</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string46</vsname>
+    <English>En5_46</English>
+    <中文>找不到指定的文件夾</中文>
+    <にほんご>JP5_46</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string47</vsname>
+    <English>En5_47</English>
+    <中文>CNC端選擇指定文件/文件夾，或刪除文件夾時，文件夾不空。</中文>
+    <にほんご>JP5_47</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string48</vsname>
+    <English>En5_48</English>
+    <中文>模板程序功能禁止的程序名稱（.TEMPL）包含在指定文件夾中。</中文>
+    <にほんご>JP5_48</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string49</vsname>
+    <English>En5_49</English>
+    <中文>受保護。</中文>
+    <にほんご>JP5_49</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string50</vsname>
+    <English>En5_50</English>
+    <中文>REJECTED。</中文>
+    <にほんご>JP5_50</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string51</vsname>
+    <English>Delete Confirmation</English>
+    <中文>確認刪除</中文>
+    <にほんご>JP5_51</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string52</vsname>
+    <English>Do you want to delete the selected item(s)?</English>
+    <中文>是否刪除選擇項目？</中文>
+    <にほんご>JP5_52</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string53</vsname>
+    <English>Delete Program</English>
+    <中文>刪除程式</中文>
+    <にほんご>JP5_53</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string54</vsname>
+    <English> program(s) has/have been deleted.</English>
+    <中文>個程式已刪除。</中文>
+    <にほんご>JP5_54</にほんご>
+  </label>
+  
+  <label>
+    <vsname>string_page5_string55</vsname>
+    <English>CNC folder creating error.</English>
+    <中文>建立CNC資料夾錯誤</中文>
+    <にほんご>JP5_55</にほんご>
+  </label>
+ 
+  <label>
+    <vsname>string_page5_string56</vsname>
+    <English>CNC folder renaming error.</English>
+    <中文> CNC資料夾重新命名錯誤</中文>
+    <にほんご>JP5_56</にほんご>
+  </label>
+  
+  <label>
+    <vsname>string_page5_string57</vsname>
+    <English>PC folder renaming error.</English>
+    <中文> PC資料夾重新命名錯誤</中文>
+    <にほんご>JP5_57</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string58</vsname>
+    <English>PC folder creating error.</English>
+    <中文>建立PC資料夾錯誤</中文>
+    <にほんご>JP5_58</にほんご>
+  </label>
+  
+  <label>
+    <vsname>string_page5_string100</vsname>
+    <English>File Name</English>
+    <中文>名稱</中文>
+    <にほんご>JP5_100</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string101</vsname>
+    <English>Type</English>
+    <中文>種類</中文>
+    <にほんご>JP5_101</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string102</vsname>
+    <English>Process</English>
+    <中文>過程</中文>
+    <にほんご>JP5_102</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string103</vsname>
+    <English>Result</English>
+    <中文>結果</中文>
+    <にほんご>JP5_103</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string104</vsname>
+    <English>Error Message</English>
+    <中文>訊息</中文>
+    <にほんご>JP5_104</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string110</vsname>
+    <English>Folder</English>
+    <中文>資料夾</中文>
+    <にほんご>JP5_110</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string111</vsname>
+    <English>Program</English>
+    <中文>程式</中文>
+    <にほんご>JP5_111</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string120</vsname>
+    <English>New</English>
+    <中文>新增</中文>
+    <にほんご>JP5_120</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string121</vsname>
+    <English>Overwrite</English>
+    <中文>覆蓋</中文>
+    <にほんご>JP5_121</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string122</vsname>
+    <English>Skip</English>
+    <中文>略過</中文>
+    <にほんご>JP5_122</にほんご>
+  </label>
+  
+  <label>
+    <vsname>string_page5_string130</vsname>
+    <English>Fail</English>
+    <中文>失敗</中文>
+    <にほんご>JP5_130</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page5_string131</vsname>
+    <English>Success</English>
+    <中文>成功</中文>
+    <にほんご>JP5_131</にほんご>
+  </label>
+
+
+  <label>
+    <vsname>string_page6_string1</vsname>
+    <English>En6_1</English>
+    <中文>中6_1</中文>
+    <にほんご>JP6_1</にほんご>
+  </label>
+  
+  <!--人員設定表格的標題-->
+  <label>
+    <vsname>string_page11_string1</vsname>
+    <English>No.</English>
+    <中文>編號</中文>
+    <にほんご>JP11_1</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page11_string2</vsname>
+    <English>Name</English>
+    <中文>姓名</中文>
+    <にほんご>JP11_2</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page11_string3</vsname>
+    <English>Account</English>
+    <中文>帳號</中文>
+    <にほんご>JP11_3</にほんご>
+  </label>
+  <label>
+    <vsname>string_page11_string4</vsname>
+    <English>Password</English>
+    <中文>密碼</中文>
+    <にほんご>JP11_4</にほんご>
+  </label>
+  
+  <!--機台設定表格的標題-->
+  <label>
+    <vsname>string_page11_string5</vsname>
+    <English>No.</English>
+    <中文>編號</中文>
+    <にほんご>JP11_5</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page11_string6</vsname>
+    <English>Machine Name</English>
+    <中文>顯示名稱</中文>
+    <にほんご>JP11_6</にほんご>
+  </label>
+  
+  <label>
+    <vsname>string_page11_emailstring1</vsname>
+    <English>Machine No.</English>
+    <中文>機台編號</中文>
+    <にほんご>JP11_em1</にほんご>
+  </label>
+  
+  <label>
+    <vsname>string_page11_emailstring2</vsname>
+    <English>Alarm No.</English>
+    <中文>異警號碼</中文>
+    <にほんご>JP11_em2</にほんご>
+  </label>
+  
+  <label>
+    <vsname>string_page11_emailstring3</vsname>
+    <English>Alarm Message</English>
+    <中文>異警訊息</中文>
+    <にほんご>JP11_em3</にほんご>
+  </label>
+  
+  <label>
+    <vsname>string_page11_emailstring4</vsname>
+    <English>Type</English>
+    <中文>異警次號碼</中文><!--應為型式-->
+    <にほんご>JP11_em4</にほんご>
+  </label>
+  
+  <label>
+    <vsname>string_page11_emailstring5</vsname>
+    <English>Program</English>
+    <中文>程式號</中文>
+    <にほんご>JP11_em5</にほんご>
+  </label>
+  
+  <label>
+    <vsname>string_page11_emailstring6</vsname>
+    <English>Block</English>
+    <中文>單節號</中文>
+    <にほんご>JP11_em6</にほんご>
+  </label>
+  
+  <label>
+    <vsname>string_page11_emailstring7</vsname>
+    <English>Tool No.</English>
+    <中文>刀號</中文>
+    <にほんご>JP11_em7</にほんご>
+  </label>
+  
+  <label>
+    <vsname>string_page11_emailstring8</vsname>
+    <English>Time</English>
+    <中文>時間</中文>
+    <にほんご>JP11_em8</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page11_msgboxstring1</vsname>
+    <English>Please check you IP input again.</English>
+    <中文>IP輸入異常</中文>
+    <にほんご>JP11_ms1</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_page11_msgboxstring2</vsname>
+    <English>This IP already exists, while you can still set up new connection to machine with this IP.
+If this is the IP that you wanted to set up, please ignore this message.</English>
+    <中文>提醒您，此IP已存在，但是您仍可以以此IP設定新的連線。
+如您確認欲設定的IP正確，請忽略這則訊息。</中文>
+    <にほんご>JP11_ms2</にほんご>
+  </label>
+  <label>
+    <vsname>string_FormUpLoadProgram_this</vsname>
+    <English>Upload Program</English>
+    <中文>上傳程式</中文>
+    <にほんご>JP上傳程式</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_FormUpLoadProgram_label1</vsname>
+    <English>Upload File(s):</English>
+    <中文>上傳檔案:</中文>
+    <にほんご>JP上傳檔案:</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_FormUpLoadProgram_groupBox1</vsname>
+    <English>Options for uploading</English>
+    <中文>上傳選項</中文>
+    <にほんご>JP上傳選項</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_FormUpLoadProgram_checkBox1</vsname>
+    <English>Do not overwrite.</English>
+    <中文>不要覆蓋</中文>
+    <にほんご>JP不要覆蓋</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_FormUpLoadProgram_checkBox2</vsname>
+    <English>Cancel the process if it fails.</English>
+    <中文>失敗時取消</中文>
+    <にほんご>JP失敗時取消</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_FormUpLoadProgram_checkBox3</vsname>
+    <English>Upload the subfolders as well.</English>
+    <中文>子目錄也上傳</中文>
+    <にほんご>JP子目錄也上傳</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_FormUpLoadProgram_Upload</vsname>
+    <English>Upload</English>
+    <中文>上傳</中文>
+    <にほんご>JP上傳</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_FormUpLoadProgram_Cancel</vsname>
+    <English>Cancel</English>
+    <中文>取消</中文>
+    <にほんご>JP取消</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_FormCreateFolder_this</vsname>
+    <English>Create Folder</English>
+    <中文>建立資料夾</中文>
+    <にほんご>JP建立資料夾</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_FormCreateFolder_label1</vsname>
+    <English>New Name:</English>
+    <中文>名稱:</中文>
+    <にほんご>JP名稱:</にほんご>
+  </label>
+  
+  <label>
+    <vsname>string_FormCreateFolder_CreateFolder</vsname>
+    <English>Create</English>
+    <中文>建立</中文>
+    <にほんご>JP建立</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_FormCreateFolder_Cancel</vsname>
+    <English>Cancel</English>
+    <中文>取消</中文>
+    <にほんご>JP取消</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_FormRename_this</vsname>
+    <English>Rename File</English>
+    <中文>變更名稱</中文>
+    <にほんご>JP變更名稱</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_FormRename_Label1</vsname>
+    <English>Original Name:</English>
+    <中文>原名稱:</中文>
+    <にほんご>JP原名稱:</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_FormRename_Label2</vsname>
+    <English>New Name:</English>
+    <中文>新名稱:</中文>
+    <にほんご>JP新名稱:</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_FormRename_Change</vsname>
+    <English>Change</English>
+    <中文>變更</中文>
+    <にほんご>JP變更</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_FormRename_Cancel</vsname>
+    <English>Cancel</English>
+    <中文>取消</中文>
+    <にほんご>JP取消</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_FormResultUpLoad_this</vsname>
+    <English>Result downloaded folders</English>
+    <中文>資料夾下載</中文>
+    <にほんご>JP資料夾下載</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_FormResultUpLoad_label1</vsname>
+    <English>Selected Folder:</English>
+    <中文>選擇資料夾:</中文>
+    <にほんご>JP選擇資料夾:</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_FormResultUpLoad_label3</vsname>
+    <English>Success:</English>
+    <中文>成功:</中文>
+    <にほんご>JP成功:</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_FormResultUpLoad_label4</vsname>
+    <English>Fail:</English>
+    <中文>失敗:</中文>
+    <にほんご>JP失敗:</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_FormResultUpLoad_label5</vsname>
+    <English>Skip:</English>
+    <中文>略過:</中文>
+    <にほんご>JP略過:</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_FormResultUpLoad_label6</vsname>
+    <English>Folder</English>
+    <中文>資料夾</中文>
+    <にほんご>JP資料夾</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_FormResultUpLoad_label7</vsname>
+    <English>Program</English>
+    <中文>程式</中文>
+    <にほんご>JP程式</にほんご>
+  </label>
+
+  <label>
+    <vsname>string_FormResultUpLoad_OK</vsname>
+    <English>OK</English>
+    <中文>OK</中文>
+    <にほんご>OK</にほんご>
+  </label>
+
+  <label>
+	<vsname>string_machine_alarm</vsname>
+	<English>Alarm State</English>
+    <中文>異警狀態</中文>
+	<にほんご>警報状態</にほんご>
+  </label>
+  <label>
+	<vsname>string_machine_info</vsname>
+	<English>Monitoring</English>
+	<中文>控制監視</中文>
+	<にほんご>制御監視</にほんご>
+  </label>
+</text>

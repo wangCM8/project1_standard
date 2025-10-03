@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Machines>
+  <Machine>
+    <No>1</No>
+    <Ip></Ip>
+    <Port>0</Port>
+  </Machine>
+  <Machine>
+    <No>2</No>
+    <Ip></Ip>
+    <Port>0</Port>
+  </Machine>
+  <Machine>
+    <No>3</No>
+    <Ip></Ip>
+    <Port>0</Port>
+  </Machine>
+  <Machine>
+    <No>4</No>
+    <Ip></Ip>
+    <Port>0</Port>
+  </Machine>
+  <Machine>
+    <No>5</No>
+    <Ip></Ip>
+    <Port>0</Port>
+  </Machine>
+  <Machine>
+    <No>6</No>
+    <Ip></Ip>
+    <Port>0</Port>
+  </Machine>
+  <Machine>
+    <No>7</No>
+    <Ip></Ip>
+    <Port>0</Port>
+  </Machine>
+  <Machine>
+    <No>8</No>
+    <Ip></Ip>
+    <Port>0</Port>
+  </Machine>
+</Machines>

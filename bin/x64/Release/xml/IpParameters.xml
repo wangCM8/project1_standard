@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Machines>
+  <Machine>
+    <No>1</No>
+    <Ip>192.168.50.196</Ip>
+    <Port>8193</Port>
+  </Machine>
+  <Machine>
+    <No>2</No>
+    <Ip>127.0.0.1</Ip>
+    <Port>8193</Port>
+  </Machine>
+  <Machine>
+    <No>3</No>
+    <Ip>192.6.1.6</Ip>
+    <Port>8193</Port>
+  </Machine>
+  <Machine>
+    <No>4</No>
+    <Ip>192.6.1.111</Ip>
+    <Port>8193</Port>
+  </Machine>
+  <Machine>
+    <No>5</No>
+    <Ip></Ip>
+    <Port>8193</Port>
+  </Machine>
+  <Machine>
+    <No>6</No>
+    <Ip></Ip>
+    <Port>8193</Port>
+  </Machine>
+  <Machine>
+    <No>7</No>
+    <Ip></Ip>
+    <Port>8193</Port>
+  </Machine>
+  <Machine>
+    <No>8</No>
+    <Ip></Ip>
+    <Port>8193</Port>
+  </Machine>
+</Machines>

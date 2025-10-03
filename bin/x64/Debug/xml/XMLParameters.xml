@@ -1,0 +1,119 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Parameters>
+  <Machine>
+    <!--like data table-->
+    <no>1</no>
+    <!--like column1 PK-->
+    <IP>192.168.1.192</IP>
+    <!--like column2-->
+    <port>8193</port>
+    <!--like column3-->
+  </Machine>
+  <!--like data table-->
+  <Machine>
+    <no>2</no>
+    <IP>192.6.1.87</IP>
+    <port>8193</port>
+  </Machine>
+  <Machine>
+    <no>3</no>
+    <IP>192.6.1.88</IP>
+    <port>8193</port>
+  </Machine>
+  <Machine>
+    <no>4</no>
+    <IP>
+    </IP>
+    <port>8193</port>
+  </Machine>
+  <Machine>
+    <no>5</no>
+    <IP>
+    </IP>
+    <port>8193</port>
+  </Machine>
+  <Machine>
+    <no>6</no>
+    <IP>
+    </IP>
+    <port>8193</port>
+  </Machine>
+  <Machine>
+    <no>7</no>
+    <IP>
+    </IP>
+    <port>8193</port>
+  </Machine>
+  <Machine>
+    <no>8</no>
+    <IP>
+    </IP>
+    <port>8193</port>
+  </Machine>
+  <Pagex>
+    <!--like database table-->
+    <ItemString>radTimePicker1</ItemString>
+    <!--like column1 PK-->
+    <ValueString>00:00:00</ValueString>
+    <!--like column2-->
+  </Pagex>
+  <!--like database table-->
+  <Pagex>
+    <ItemString>radTimePicker2</ItemString>
+    <ValueString>12:00:00</ValueString>
+  </Pagex>
+  <Pagex>
+    <ItemString>radTimeSpanPicker1</ItemString>
+    <ValueString>00:00:00</ValueString>
+  </Pagex>
+  <Email>
+    <Item>To</Item>
+    <ValueString>porter.wang1@yahoo.com.tw</ValueString>
+  </Email>
+  <Email>
+    <Item>CC</Item>
+    <ValueString>
+    </ValueString>
+  </Email>
+  <Email>
+    <Item>Subject</Item>
+    <ValueString>test </ValueString>
+  </Email>
+  <Email>
+    <Item>Username</Item>
+    <ValueString>will03913@gmail.com</ValueString>
+  </Email>
+  <Email>
+    <Item>Password</Item>
+    <ValueString>nkutqivvfwuawvqe</ValueString>
+  </Email>
+  <Email>
+    <Item>Port</Item>
+    <ValueString>587</ValueString>
+  </Email>
+  <Email>
+    <Item>SMTP</Item>
+    <ValueString>smtp.gmail.com</ValueString>
+  </Email>
+  <Email>
+    <Item>Alarmemail</Item>
+    <ValueString>
+    </ValueString>
+  </Email>
+  <Email>
+    <Item>SSL</Item>
+    <ValueString>
+    </ValueString>
+  </Email>
+  <Setting>
+    <Item>OutputDir</Item>
+    <ValueString>D:\t</ValueString>
+  </Setting>
+  <Language>
+    <Item>Type</Item>
+    <ValueString>中文</ValueString>
+  </Language>
+  <Number>
+    <no>8</no>
+  </Number>
+</Parameters>
